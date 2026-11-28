@@ -1,0 +1,236 @@
+/* Lab 10 - Task 5: style.css (shared by all four pages)
+   Imad Ahmad | 2602970 | Air University Islamabad */
+
+/* ---------- Reset and base ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #222222;
+  background-color: #f7f5f8;
+  margin: 0;
+  padding: 0;
+}
+
+/* Keeps page content centered and readable */
+main, .container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+/* ---------- Headings ---------- */
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  color: #4a2545;
+}
+
+h1 {
+  text-align: center;
+  border-bottom: 3px solid #d48c1c;
+  padding-bottom: 8px;
+}
+
+h2 {
+  margin-top: 24px;
+}
+
+/* ---------- Navigation menu (ul) ---------- */
+nav ul,
+ul.nav,
+ul.navbar {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background-color: #361932;
+  overflow: hidden;
+}
+
+nav ul li,
+ul.nav li,
+ul.navbar li {
+  float: left;
+}
+
+nav ul li a,
+ul.nav li a,
+ul.navbar li a {
+  display: block;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 14px 22px;
+}
+
+nav ul li a:hover,
+ul.nav li a:hover,
+ul.navbar li a:hover {
+  background-color: #5e3158;
+}
+
+/* Current page link */
+nav ul li a.active,
+ul.nav li a.active,
+ul.navbar li a.active {
+  background-color: #d48c1c;
+}
+
+/* ---------- Links (correct order: link, visited, hover, active) ---------- */
+a:link {
+  color: #1d5fa3;
+  font-weight: bold;
+}
+
+a:visited {
+  color: #5b3b8c;
+}
+
+a:hover {
+  color: #d48c1c;
+}
+
+a:active {
+  color: #a6680a;
+}
+
+/* Nav links keep white text (override the general link colors above) */
+nav a:link,
+nav a:visited,
+ul.nav a:link,
+ul.nav a:visited,
+ul.navbar a:link,
+ul.navbar a:visited {
+  color: #ffffff;
+  font-weight: normal;
+}
+
+/* ---------- Cards / Sections ---------- */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #dfd7de;
+  border-radius: 8px;
+  padding: 16px 24px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+/* ---------- Table ---------- */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background-color: #ffffff;
+  margin: 16px 0;
+}
+
+caption {
+  font-weight: bold;
+  color: #4a2545;
+  padding: 8px;
+}
+
+th {
+  background-color: #4a2545;
+  color: #ffffff;
+}
+
+th, td {
+  border: 1px solid #cbbec9;
+  padding: 10px;
+  text-align: left;
+}
+
+/* Zebra stripes */
+tbody tr:nth-child(even),
+table tr:nth-child(even) td {
+  background-color: #f3edf2;
+}
+
+/* Hover row */
+tbody tr:hover,
+table tr:hover td {
+  background-color: #fdf3e1;
+}
+
+/* ---------- Form inputs ---------- */
+form {
+  background-color: #ffffff;
+  border: 1px solid #dfd7de;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+label {
+  display: inline-block;
+  margin-top: 8px;
+  font-weight: bold;
+  color: #4a2545;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  max-width: 400px;
+  padding: 8px 10px;
+  border: 2px solid #baaab8;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+/* :focus style for inputs */
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #d48c1c;
+  background-color: #fffcf5;
+}
+
+input[type="submit"],
+input[type="reset"],
+button {
+  background-color: #4a2545;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover,
+button:hover {
+  background-color: #d48c1c;
+}
+
+/* ---------- Media page ---------- */
+img, video {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+audio {
+  width: 100%;
+  max-width: 400px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: 16px;
+  margin-top: 30px;
+  color: #634d60;
+  border-top: 1px solid #d5c8d3;
+}
